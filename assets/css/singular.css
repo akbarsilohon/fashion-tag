@@ -348,3 +348,20 @@
 .fash_comment-submit:hover{
     background: var(--fash-link-hover);
 }
+
+@media(max-width:540px){
+    .fash_single_post_title{
+        font-size: 22px;
+    }
+    .fash_singular_thumb,
+    .fash_content p img,
+    .fash_content p a img{
+        width: calc(100% + 30px) !important;
+        max-width: calc(100% + 30px) !important;
+        border-radius: 0;
+        margin-left: -15px !important;
+    }
+    .fash_related_loop{
+        grid-template-columns: 1fr;
+    }
+}

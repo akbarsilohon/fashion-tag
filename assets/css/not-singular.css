@@ -128,3 +128,19 @@
 .grid_search .fash_listbiasa h2{
     font-size: 18px;
 }
+
+@media(max-width:790px){
+    .grid_search{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:540px){
+    .fash_listbiasa,
+    .grid_search .fash_listbiasa{
+        grid-template-columns: 1fr;
+    }
+    .fash_list_heading_link h2 {
+        font-size: 17px;
+    }
+}

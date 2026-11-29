@@ -777,6 +777,14 @@ img{
     .fash_404_loop_posts{
         grid-template-columns: repeat(2, 1fr);
     }
+    .fash_gridbox{
+        grid-template-columns: 1fr;
+    }
+    .fashlist-post{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
 }
 
 @media(max-width:540px){
@@ -787,6 +795,9 @@ img{
         gap: 3rem;
     }
     .fash_404_loop_posts{
+        grid-template-columns: 1fr;
+    }
+    .fashlist-post{
         grid-template-columns: 1fr;
     }
 }

@@ -69,3 +69,13 @@ function fash_cetak_kategori_dengan_link( $class, $faw ){
 
     echo $output;
 }
+
+// The Excerpt More ==================
+add_filter('excerpt_more', function(){
+    return '...';
+});
+
+// Excerpt Length =====================
+add_filter('excerpt_length', function(){
+    return 20;
+});
