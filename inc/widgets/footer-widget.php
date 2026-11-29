@@ -181,14 +181,10 @@ class Fash_Tag_Post_Cat extends WP_Widget {
         if(!empty($allCats)){ ?>
             <div class="fash-liscats">
                 <?php foreach($allCats as $cat){ ?>
-                    <a
-                        href="<?php echo esc_url(get_category_link($cat->term_id)); ?>"
-                        class="fash-cat">
-
+                    <a href="<?php echo esc_url(get_category_link($cat->term_id)); ?>" class="fash-cat">
                         <span class="fash-cat_text">
                             <?php echo esc_html($cat->name); ?>
                         </span>
-
                         <i class="fa-solid fa-angle-right"></i>
                     </a>
                 <?php } ?>
@@ -253,8 +249,7 @@ class Fash_Tag_Post_Type_Page extends WP_Widget {
         if(!empty($pages)){ ?>
             <div class="fash-page-list">
                 <?php foreach($pages as $page){ ?>
-                    <a href="<?php echo esc_url(get_permalink($page->ID)); ?>"
-                        class="fash-page-link">
+                    <a href="<?php echo esc_url(get_permalink($page->ID)); ?>" class="fash-page-link">
                         <span class="fash-page-text">
                             <?php echo esc_html($page->post_title); ?>
                         </span>

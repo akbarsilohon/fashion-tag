@@ -427,6 +427,133 @@ img{
     color: #777;
 }
 
+/* Sidebar css ====================== */
+.fash_sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.fst_wgs-title{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--fash-body-text);
+    margin-bottom: 10px;
+}
+.fst_wgs-title span::before,
+.fst_wgs-title span::after{
+    content: "";
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+}
+.fst_wgs-title span::before{
+    background-color: var(--fash-main-color);
+    margin-right: 10px;
+}
+.fst_wgs-title span::after{
+    background-color: var(--fash-accent-color);
+    margin-left: 10px;
+}
+
+/* Kategori dan halaman sidebar */
+.fash-liscats,
+.fash-page-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.fash-cat,
+.fash-page-link{
+    color: var(--fash-link-color);
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: ease-in-out 0.3s;
+    font-weight: 600;
+}
+.fash-cat:hover,
+.fash-page-link:hover{
+    color: var(--fash-link-hover);
+}
+.fash-cat i,
+.fash-page-link i{
+    font-size: 12px;
+}
+
+/* Popular and Recent post Sidebar */
+.fashlist-post{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.fashlist-new-post{
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 1rem;
+}
+.fashlist-thumb{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16/12;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.fashlist-thumb img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: ease-in-out 0.3s;
+}
+.fashlist-thumb:hover img{
+    transform: scale(1.05);
+}
+.fashlist-content{
+    display: flex;
+    flex-direction: column;
+}
+.fashlist-title{
+    font-size: 14px;
+    line-height: 1.45;
+}
+.fashlist-title a{
+    color: var(--fash-link-color);
+    text-decoration: none;
+    transition: ease-in-out 0.3s;
+}
+.fashlist-title:hover a{
+    color: var(--fash-link-hover);
+}
+
+/* Sidebar tags --------------------- */
+.fst_wgs-widget .fash_wgpub_tags{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.fst_wgs-widget .fash_wgpub_tag_link{
+    width: max-content;
+    padding: 6px 16px;
+    border-radius: 5px;
+    border: 1px solid var(--fash-link-color);
+    font-size: 14px;
+}
+.fst_wgs-widget .fash_wgpub_tag_link i{
+    font-size: 12px;
+}
+.fst_wgs-widget .fash_wgpub_tag_link:hover{
+    border: 1px solid var(--fash-link-hover);
+    color: var(--fash-link-hover);
+}
 
 /* Footer Container
 ===================================== */

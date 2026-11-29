@@ -58,10 +58,13 @@ if (is_singular('post')) {
                                 </a>
 
                                 <time datetime="<?php echo esc_attr(get_the_date('c')); ?>" class="fash_singular_date">
+                                    <i class="fa-regular fa-calendar"></i>
                                     <?php echo esc_html(get_the_date('d F Y')); ?>
                                 </time>
                             </div>
                         </div>
+
+                        <?php the_title('<h2 class="fash_single_post_title">', '</h2>'); ?>
                     </div>
 
                     <!-- Thumbnails -->
@@ -74,28 +77,28 @@ if (is_singular('post')) {
                             )
                         );
                     } ?>
+                </div>
 
-                    <!-- The Content -->
-                    <div class="fash_content">
-                        <?php the_content(); ?>
-                    </div>
+                <!-- The Content -->
+                <div class="fash_content">
+                    <?php the_content(); ?>
+                </div>
 
-                    <!-- Post tags -->
-                    <div class="fash_singular_tags">
-                        <?php
-                        $tags = get_the_tags();
-                        if ($tags) {
-                            foreach ($tags as $tag) {
-                                ?>
-                                <a href="<?php echo esc_url(get_tag_link($tag->term_id)); ?>" class="fash_singular_tag">
-                                    <i class="fa-solid fa-hashtag"></i>
-                                    <?php echo esc_html($tag->name); ?>
-                                </a>
-                                <?php
-                            }
+                <!-- Post tags -->
+                <div class="fash_singular_tags">
+                    <?php
+                    $tags = get_the_tags();
+                    if ($tags) {
+                        foreach ($tags as $tag) {
+                            ?>
+                            <a href="<?php echo esc_url(get_tag_link($tag->term_id)); ?>" class="fash_singular_tag">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <?php echo esc_html($tag->name); ?>
+                            </a>
+                            <?php
                         }
-                        ?>
-                    </div>
+                    }
+                    ?>
                 </div>
             </article>
 

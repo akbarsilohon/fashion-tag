@@ -7,8 +7,8 @@ add_action('widgets_init', function(){
         'description'   => 'Widget di sidebar Khusus Home page di Tema Fashion Tag',
         'before_widget' => '<div class="fst_wgs-widget %2$s">',
         'after_widget'  => '</div>',
-        'before_title'  => '<h4 class="fst_wgs-title">',
-        'after_title'   => '</h4>',
+        'before_title'  => '<h4 class="fst_wgs-title"><span>',
+        'after_title'   => '</span></h4>',
     ));
 
     register_sidebar(array(
@@ -17,8 +17,8 @@ add_action('widgets_init', function(){
         'description'   => 'Widget di sidebar Khusus halaman singular dan arsip page di Tema Fashion Tag',
         'before_widget' => '<div class="fst_wgs-widget %2$s">',
         'after_widget'  => '</div>',
-        'before_title'  => '<h4 class="fst_wgs-title">',
-        'after_title'   => '</h4>',
+        'before_title'  => '<h4 class="fst_wgs-title"><span>',
+        'after_title'   => '</span></h4>',
     ));
 });
 
